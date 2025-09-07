@@ -1,7 +1,3 @@
-¡Qué bueno que te gustó! 🚀
-Aquí tienes un **README.md** pensado para tu repositorio con el script de la GUI para QMK:
-
-````markdown
 # QMK Helper GUI · Lily58
 
 Interfaz gráfica simple en **Python (Tkinter)** para manejar los comandos de QMK en Linux Debian sin depender de la terminal.  
