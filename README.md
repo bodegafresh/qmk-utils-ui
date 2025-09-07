@@ -26,10 +26,11 @@ Pensado para el teclado **Lily58** con keymap `bodegafresh_latam`, aunque puede 
 ## 📦 Requisitos
 
 1. **Python 3** con Tkinter:
+   
    ```bash
    sudo apt update
    sudo apt install -y python3 python3-tk
-````
+   ```
 
 2. **QMK CLI** instalado y configurado:
 
@@ -96,3 +97,4 @@ Compilación exitosa y lista para flashear:
 ## 📝 Licencia
 
 MIT © 2025 - Hecho con ❤️ para simplificar la vida de quienes flashean teclados QMK.
+
